@@ -38,95 +38,77 @@ HTML	Frontend Structure
 CSS	Styling
 JavaScript	Frontend Logic
 Maven	Build Tool
-Project Structure
-ExpenseTracker
-│
-├── backend
-│   ├── controller
-│   ├── service
-│   ├── repository
-│   ├── model
-│   └── resources
-│
-├── frontend
-│   ├── html
-│   ├── css
-│   └── js
-│
-└── README.md
+
 Installation & Setup
 1. Clone the Repository
-git clone https://github.com/its14pallavi/ExpenseTracker.git
+   git clone https://github.com/its14pallavi/ExpenseTracker.git
 2. Configure MySQL Database
+ 
+    Open MySQL Workbench
+     and run:
+ 
+    CREATE DATABASE expensetracker;
 
-Open MySQL Workbench
- and run:
-
-CREATE DATABASE expensetracker;
 3. Configure Backend
+   
+     Update application.properties:
+     
+     spring.datasource.url=jdbc:mysql://localhost:3306/expensetracker
+     spring.datasource.username=root
+     spring.datasource.password=your_password
+     
+     spring.jpa.hibernate.ddl-auto=update
+     spring.jpa.show-sql=true
 
-Update application.properties:
-
-spring.datasource.url=jdbc:mysql://localhost:3306/expensetracker
-spring.datasource.username=root
-spring.datasource.password=your_password
-
-spring.jpa.hibernate.ddl-auto=update
-spring.jpa.show-sql=true
 4. Run Spring Boot Application
+   
+   Run the application from IntelliJ IDEA or using Maven:
+   
+   mvn spring-boot:run
+   
+   Backend runs on:
+   
+   http://localhost:8080
 
-Run the application from IntelliJ IDEA or using Maven:
-
-mvn spring-boot:run
-
-Backend runs on:
-
-http://localhost:8080
 5. Run Frontend
+  
+   Open frontend files in browser
+   OR use Live Server extension in VS Code.
 
-Open frontend files in browser
-OR use Live Server extension in VS Code.
-
-API Endpoints
-User APIs
-Method	Endpoint	Description
-POST	/ExpTrack/register	Register new user
-POST	/ExpTrack/login	User login
-Sample Request
-Register User
-{
-  "username": "pallavi",
-  "email": "pallavi@gmail.com",
-  "password": "1234"
-}
-Future Enhancements
-JWT Authentication
-Expense categories
-Monthly analytics
-Charts and graphs
-Export transactions
-Cloud deployment
-Mobile responsive dashboard
-Screenshots
-
-Add project screenshots here
-
-Deployment
-
-Frontend can be deployed on:
-
-Netlify
-Vercel
-
-Backend can be deployed on:
-
-Render
-Railway
-Contributing
-
-Contributions are welcome!
-Feel free to fork the repository and submit pull requests.
-
-Author
-
-Developed by Pallavi Disale 🚀
+   API Endpoints
+   User APIs
+   Method	Endpoint	Description
+   POST	/ExpTrack/register	Register new user
+   POST	/ExpTrack/login	User login
+   
+   Future Enhancements
+   JWT Authentication
+   Expense categories
+   Monthly analytics
+   Charts and graphs
+   Export transactions
+   Cloud deployment
+   Mobile responsive dashboard
+   Screenshots
+   
+   Add project screenshots here
+   
+   Deployment
+   
+   Frontend can be deployed on:
+   
+   Netlify
+   Vercel
+   
+   Backend can be deployed on:
+   
+   Render
+   Railway
+   Contributing
+   
+   Contributions are welcome!
+   Feel free to fork the repository and submit pull requests.
+   
+   Author
+   
+   Developed by Pallavi Disale 🚀
